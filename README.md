@@ -2,6 +2,10 @@
 
 # Laravel Go Tawk To
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-tawk-to?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-tawk-to/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-tawk-to/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-tawk-to/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-tawk-to?style=flat-square)](LICENSE.md)
+
 [Tawk.to live chat](https://www.tawk.to) for [Laravel for Go](https://go.laravel.com), with its settings stored in the database: change them without a deploy.
 
 Go port of [jeffersongoncalves/laravel-tawk-to](https://github.com/jeffersongoncalves/laravel-tawk-to). The settings live in the same `settings` rows (group `tawk_to`), through [laravel-go-settings](https://github.com/jeffersongoncalves/laravel-go-settings), so a PHP app and a Go app can share them.
